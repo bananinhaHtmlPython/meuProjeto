@@ -7,7 +7,7 @@ const alunos = [
 ]
 //mostrar todo o array
 //console.log(alunos)
-//acessar umj elemento específico pelo índice
+//acessar um elemento específico pelo índice
 console.log('terceiro elemento: ', alunos[3])
 
 //Obter a quantidade de elementos
@@ -19,7 +19,7 @@ console.log('conteudo da ultima posicao', alunos[alunos.length-1]) //aluno no ú
 //Tentando acessar um indice inexistente
 console.log('indice inexixtente', alunos[400])
 
-//----------------------------------------------------------------
+//-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 //alterando um único elemento
 console.log('antes da alteração: ', alunos)
@@ -44,7 +44,8 @@ console.log('apos remoção do aluno no inicio', alunos)
 
 //geralmente iremos usar o push e o pop
 
-//----------------------------------------------------------
+//-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 const professores: string[] = ["josue","vini","ana","ina","douglas","renato"]
 //for(variavel, condição saída, incremento)
 //for(let i = 0; i < professores.length; i++){ //ou i <= professores.length - 1
@@ -76,3 +77,4 @@ professores.forEach((professor, indice) => {
 //o que ficará dentro do parenteses será uma função
 //forEach iá chamar funções
 
+//-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
